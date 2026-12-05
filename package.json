@@ -1,0 +1,52 @@
+{
+  "name": "api-forge",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "tsx tests/automated-security-and-engine.ts && tsx tests/library-api-live-test.ts && tsx tests/automated-discovery-and-contract.ts && tsx tests/automated-auth-security.ts && tsx tests/automated-authz-security.ts && tsx tests/automated-injection-security.ts && tsx tests/automated-advanced-input-security.ts && tsx tests/automated-sensitive-data-security.ts && tsx tests/automated-security-misconfiguration.ts && tsx tests/automated-resource-consumption-security.ts && tsx tests/automated-generalization.ts && tsx tests/automated-fullstack-generator.ts",
+    "test:security": "tsx tests/automated-security-and-engine.ts",
+    "test:live": "tsx tests/library-api-live-test.ts",
+    "test:discovery": "tsx tests/automated-discovery-and-contract.ts",
+    "test:auth": "tsx tests/automated-auth-security.ts",
+    "test:authz": "tsx tests/automated-authz-security.ts",
+    "test:injection": "tsx tests/automated-injection-security.ts",
+    "test:advanced-input": "tsx tests/automated-advanced-input-security.ts",
+    "test:disclosure": "tsx tests/automated-sensitive-data-security.ts",
+    "test:misconfig": "tsx tests/automated-security-misconfiguration.ts",
+    "test:resource": "tsx tests/automated-resource-consumption-security.ts",
+    "test:generalization": "tsx tests/automated-generalization.ts",
+    "test:fullstack": "tsx tests/automated-fullstack-generator.ts",
+    "test:ai": "tsx tests/automated-ai-provider-integration.ts"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.75.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/jszip": "^3.4.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}
